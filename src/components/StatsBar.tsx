@@ -28,7 +28,7 @@ const STATS: Stat[] = [
   { value: 3, suffix: "+", label: "Projects Shipped", color: "text-indigo-500" },
   { value: 4, suffix: "", label: "Certifications", color: "text-emerald-500" },
   { value: 6, suffix: " mo", label: "Industry Experience", color: "text-violet-500" },
-  { value: 2, suffix: "", label: "Hackathon Wins", color: "text-rose-500" },
+  { value: 1, suffix: "", label: "Hackathon Wins", color: "text-rose-500" },
 ];
 
 export function StatsBar() {

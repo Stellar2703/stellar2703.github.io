@@ -62,7 +62,7 @@ export function SectionNavigator() {
           exit={{ opacity: 0, x: 20 }}
           transition={{ duration: 0.3, ease: "easeOut" }}
           aria-label="Page sections"
-          className="fixed right-6 top-1/2 -translate-y-1/2 z-50 hidden xl:flex flex-col gap-3 items-end"
+          className="fixed right-6 top-1/2 -translate-y-1/2 z-40 hidden xl:flex flex-col gap-4.5 items-end"
         >
           {SECTIONS.map(({ id, label, color }) => {
             const isActive = active === id;
@@ -70,12 +70,12 @@ export function SectionNavigator() {
               <button
                 key={id}
                 onClick={() => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" })}
-                className="group flex items-center gap-2.5 focus:outline-none"
+                className="group flex items-center gap-3 focus:outline-none"
                 title={label}
               >
                 {/* Label — shows on hover or when active */}
                 <span className={cn(
-                  "text-[10px] font-bold tracking-widest uppercase transition-all duration-200",
+                  "text-[12px] font-bold tracking-widest uppercase transition-all duration-200",
                   isActive
                     ? "opacity-100 text-foreground"
                     : "opacity-0 group-hover:opacity-50 text-muted translate-x-1 group-hover:translate-x-0"
@@ -86,11 +86,11 @@ export function SectionNavigator() {
                 {/* Indicator bar */}
                 <motion.div
                   animate={{
-                    width:        isActive ? 22 : 6,
-                    borderRadius: isActive ? 3 : 999,
+                    width:        isActive ? 28 : 8,
+                    borderRadius: isActive ? 4 : 999,
                   }}
                   transition={{ duration: 0.2, ease: "easeOut" }}
-                  className={cn("h-[5px] flex-shrink-0 transition-opacity duration-200", color, isActive ? "opacity-100" : "opacity-25 group-hover:opacity-50")}
+                  className={cn("h-[7px] flex-shrink-0 transition-opacity duration-200", color, isActive ? "opacity-100" : "opacity-25 group-hover:opacity-50")}
                 />
               </button>
             );

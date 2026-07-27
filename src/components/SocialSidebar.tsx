@@ -68,37 +68,37 @@ const buildLinks = (urls: Props["urls"] = {}) => [
     label: "GitHub",
     Icon:  GitHubIcon,
     // Force near-black in light mode so the icon is always visible on any bg
-    color: "text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 hover:border-gray-500 dark:hover:border-gray-400",
+    color: "text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 hover:border-gray-500/30 dark:hover:border-gray-400/30",
   },
   {
     href:  urls.linkedin,
     label: "LinkedIn",
     Icon:  LinkedInIcon,
-    color: "text-[#0A66C2] hover:bg-[#0A66C2]/8 hover:border-[#0A66C2]/50",
+    color: "text-[#0A66C2] hover:bg-[#0A66C2]/8 hover:border-[#0A66C2]/30",
   },
   {
     href:  urls.leetcode,
     label: "LeetCode",
     Icon:  LeetCodeIcon,
-    color: "text-[#FFA116] hover:bg-[#FFA116]/8 hover:border-[#FFA116]/50",
+    color: "text-[#FFA116] hover:bg-[#FFA116]/8 hover:border-[#FFA116]/30",
   },
   {
     href:  urls.credly || "https://www.credly.com/users/stellar2703",
     label: "Credly",
     Icon:  CredlyIcon,
-    color: "text-[#FF6B00] hover:bg-[#FF6B00]/8 hover:border-[#FF6B00]/50",
+    color: "text-[#FF6B00] hover:bg-[#FF6B00]/8 hover:border-[#FF6B00]/30",
   },
   {
     href:  urls.blog || urls.portfolio,
     label: "Portfolio",
     Icon:  GlobeIcon,
-    color: "text-violet-600 dark:text-violet-400 hover:bg-violet-500/8 hover:border-violet-500/50",
+    color: "text-violet-600 dark:text-violet-400 hover:bg-violet-500/8 hover:border-violet-500/30",
   },
   {
     href:  `mailto:${urls.email}`,
     label: "Email",
     Icon:  MailIcon,
-    color: "text-[#EA4335] hover:bg-[#EA4335]/8 hover:border-[#EA4335]/50",
+    color: "text-[#EA4335] hover:bg-[#EA4335]/8 hover:border-[#EA4335]/30",
   },
 ].filter(l => l.href && l.href !== "mailto:" && l.href !== "mailto:undefined");
 
@@ -143,7 +143,7 @@ export function SocialSidebar({ urls = {} }: Props) {
           transition={{ duration: 0.3, ease: "easeOut" }}
           className="fixed left-5 top-1/2 -translate-y-1/2 z-50 hidden lg:block"
         >
-          <div className="flex flex-col gap-2 p-2 rounded-2xl border border-border bg-card shadow-lg backdrop-blur-sm">
+          <div className="flex flex-col gap-2 p-2 rounded-2xl border border-border/30 bg-card shadow-lg backdrop-blur-sm">
             {links.map(({ href, label, Icon, color }) => (
               <Link
                 key={label}
@@ -153,7 +153,7 @@ export function SocialSidebar({ urls = {} }: Props) {
                 title={label}
                 className={cn(
                   "group relative flex items-center justify-center w-9 h-9 rounded-xl",
-                  "border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900",
+                  "border border-slate-200/30 dark:border-slate-800/30 bg-white dark:bg-slate-900/40",
                   "transition-all duration-200",
                   color
                 )}

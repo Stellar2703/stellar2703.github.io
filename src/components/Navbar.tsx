@@ -120,7 +120,7 @@ export function Navbar() {
               
               {/* Blog Link */}
               <Link
-                href="https://stellar2703.github.io"
+                href="https://stellar2703.github.io/blog"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-foreground transition-colors flex items-center gap-2"
