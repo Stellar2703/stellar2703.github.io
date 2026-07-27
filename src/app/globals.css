@@ -1,5 +1,15 @@
 @import "tailwindcss";
 
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-accent: var(--accent);
+}
+
 /* Colorful & Elegant Theme Variables */
 :root {
   --background: #eef2ff; /* Soft lavender/indigo tint instead of pure white */
