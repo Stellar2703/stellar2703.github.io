@@ -1,10 +1,11 @@
 "use client";
 
 const TECH = [
-  "Java", "Python", "JavaScript", "C", "Node.js", "Express.js",
-  "Spring Boot", "REST APIs", "MySQL", "Docker", "Kubernetes",
-  "AWS", "Jenkins", "Grafana", "OpenStack", "Git", "Linux",
-  "Next.js", "React", "Data Structures", "System Design", "OOP",
+  "Java", "Python", "C", "SQL", "Spring Boot", "REST APIs",
+  "Node.js", "Express.js", "MySQL", "MongoDB", "PostgreSQL", "Redis",
+  "Docker", "AWS", "GCP", "Git", "GitHub", "Linux", "CI/CD",
+  "RISC-V", "SIMD", "RVV", "Next.js", "React", "Pathway",
+  "Gemini API", "Cloudinary", "Apache Guacamole", "Trivy",
 ];
 
 const ITEMS = [...TECH, ...TECH];

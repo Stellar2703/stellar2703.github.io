@@ -72,7 +72,10 @@ export function Navbar() {
         className="fixed top-0 left-0 right-0 z-50 border-b transition-all duration-300"
         style={{
           backgroundColor: useTransform(bgOpacity, () => `var(--glass-bg)`),
-          borderColor: useTransform(borderOpacity, (v) => `rgba(15, 23, 42, ${v * 0.08})`),
+          borderColor: useTransform(
+            borderOpacity,
+            (v) => `color-mix(in srgb, var(--border) ${v * 100}%, transparent)`
+          ),
           backdropFilter: "blur(12px)",
         }}
       >
@@ -136,8 +139,9 @@ export function Navbar() {
               {mounted ? (
                 <button
                   onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-                  className="p-2 rounded-lg hover:bg-foreground/5 text-muted hover:text-foreground transition-colors"
-                  aria-label="Toggle Theme"
+                  className="rounded-lg p-2 text-muted transition-colors hover:bg-foreground/5 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+                  title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
                 >
                   {theme === "dark" ? <Sun className="size-4.5" /> : <Moon className="size-4.5" />}
                 </button>
@@ -151,8 +155,9 @@ export function Navbar() {
               {mounted && (
                 <button
                   onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-                  className="p-2 rounded-lg hover:bg-foreground/5 text-muted hover:text-foreground transition-colors"
-                  aria-label="Toggle Theme"
+                  className="rounded-lg p-2 text-muted transition-colors hover:bg-foreground/5 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+                  title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
                 >
                   {theme === "dark" ? <Sun className="size-4.5" /> : <Moon className="size-4.5" />}
                 </button>

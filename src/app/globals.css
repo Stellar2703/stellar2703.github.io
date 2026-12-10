@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -12,31 +14,33 @@
 
 /* Colorful & Elegant Theme Variables */
 :root {
-  --background: #eef2ff; /* Soft lavender/indigo tint instead of pure white */
-  --foreground: #0f172a; /* Deep slate gray */
-  --muted: #475569; /* Slate grey */
-  --border: rgba(99, 102, 241, 0.12); /* Faint indigo border */
-  --card: #ffffff; /* Clean pure white cards for contrast */
-  --card-foreground: #0f172a;
-  --accent: #6366f1; /* Indigo accent */
-  --glass-bg: rgba(255, 255, 255, 0.85);
-  --glass-border: rgba(99, 102, 241, 0.08);
-  --shadow: 0 10px 30px -3px rgba(99, 102, 241, 0.05), 0 4px 12px -2px rgba(99, 102, 241, 0.02);
-  --grid-color: rgba(99, 102, 241, 0.03);
+  color-scheme: light;
+  --background: #f7f8fc;
+  --foreground: #111827;
+  --muted: #475569;
+  --border: rgba(71, 85, 105, 0.18);
+  --card: #ffffff;
+  --card-foreground: #111827;
+  --accent: #4f46e5;
+  --glass-bg: rgba(248, 250, 252, 0.92);
+  --glass-border: rgba(71, 85, 105, 0.14);
+  --shadow: 0 10px 30px -3px rgba(15, 23, 42, 0.08), 0 4px 12px -2px rgba(15, 23, 42, 0.04);
+  --grid-color: rgba(79, 70, 229, 0.035);
 }
 
 .dark {
-  --background: #090714; /* Deep violet night space background */
-  --foreground: #fafafa; /* Soft white */
-  --muted: #a1a1aa; /* Sage gray */
-  --border: rgba(168, 85, 247, 0.18); /* Subtle violet border */
-  --card: #120e22; /* Deep violet card background */
-  --card-foreground: #fafafa;
-  --accent: #a855f7; /* Violet/Purple accent */
-  --glass-bg: rgba(18, 14, 34, 0.85);
-  --glass-border: rgba(168, 85, 247, 0.08);
-  --shadow: 0 10px 30px -3px rgba(0, 0, 0, 0.6);
-  --grid-color: rgba(168, 85, 247, 0.03);
+  color-scheme: dark;
+  --background: #0b1020;
+  --foreground: #f8fafc;
+  --muted: #b6c0d0;
+  --border: rgba(148, 163, 184, 0.2);
+  --card: #111827;
+  --card-foreground: #f8fafc;
+  --accent: #a78bfa;
+  --glass-bg: rgba(11, 16, 32, 0.92);
+  --glass-border: rgba(148, 163, 184, 0.16);
+  --shadow: 0 10px 30px -3px rgba(0, 0, 0, 0.5);
+  --grid-color: rgba(167, 139, 250, 0.04);
 }
 
 /* Base resets & transitions */

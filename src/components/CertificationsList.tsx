@@ -22,7 +22,7 @@ export function CertificationsList({ items }: { items: NonNullable<Resume["certi
         </div>
         <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-3">Certifications</h2>
         <p className="text-muted max-w-md mx-auto text-sm sm:text-base">
-          Industry-certified credentials and platform specializations
+          Professional certifications and skill badges from Credly
         </p>
       </motion.div>
 

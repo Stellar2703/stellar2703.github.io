@@ -60,9 +60,13 @@ export function Hero({ name = "", summary = "" }: Props) {
   return (
     <section className="relative w-full min-h-[90vh] flex flex-col items-center justify-center text-center gap-4 px-6 overflow-hidden">
       {/* 3D Canvas — background layer */}
-      <div className="absolute inset-0 z-0 opacity-70 dark:opacity-50 pointer-events-none">
+      <div className="absolute inset-0 z-0 opacity-10 dark:opacity-5 pointer-events-none">
         <ThreeCanvas />
       </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-b from-background/45 via-background/25 to-background/50 dark:from-background/35 dark:via-background/20 dark:to-background/40"
+      />
 
       <motion.div style={{ y, opacity }} className="relative z-10 space-y-4 max-w-4xl flex flex-col items-center">
 

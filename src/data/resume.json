@@ -109,6 +109,47 @@
   ],
   "projects": [
     {
+      "name": "ImpactLens – AI-Powered Media Intelligence Platform",
+      "description": "Built an AI-powered media intelligence platform that turns field photos and videos into searchable evidence and project insights. Features include semantic search, AI tagging and activity classification, human-reviewed verification, media provenance, milestone comparisons, and impact reporting workflows.",
+      "url": "https://github.com/Stellar2703/ImpactLens-Cloudinary",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Cloudinary",
+        "AI"
+      ]
+    },
+    {
+      "name": "AssetFlow – Enterprise Asset & Resource Management",
+      "description": "Contributed testing, documentation, and demo preparation for a role-based asset management application covering allocations, transfers, maintenance, audits, bookings, notifications, and reporting.",
+      "url": "https://github.com/Stellar2703/AssetFlow-Enterprise-Asset-Resource-Management-System",
+      "tags": [
+        "React",
+        "Vite",
+        "Node.js",
+        "Express",
+        "MySQL",
+        "Role-Based Access"
+      ]
+    },
+    {
+      "name": "ContainerStream OS – Cloud Desktop Platform",
+      "description": "Built a Docker-based cloud desktop platform with browser-accessible workspaces, GPU-enabled container management, and real-time resource monitoring. Integrated Apache Guacamole for desktop streaming, a workspace image marketplace, and Trivy vulnerability scanning.",
+      "url": "https://github.com/Stellar2703/Stream_Datastack",
+      "tags": [
+        "Next.js",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Docker",
+        "Apache Guacamole",
+        "Trivy"
+      ]
+    },
+    {
       "name": "Stellar Assessments – Online Assessment Platform",
       "description": "Developed a Spring Boot backend with a layered controller–service–repository architecture, supporting 100+ concurrent users in stress testing. Built secure, isolated Docker-based code execution environments and automated evaluation and monitoring pipelines, reducing operational overhead by 50%. Optimized database indexing and query execution plans, improving throughput by 35%.",
       "url": "https://sa.bitinfra.in",
@@ -151,21 +192,73 @@
   ],
   "certifications": [
     {
-      "name": "Professional Cloud Architect",
-      "issuer": "Google",
-      "date": "2025",
+      "name": "Professional Cloud Architect Certification",
+      "issuer": "Google Cloud",
+      "date": "Issued Mar 16, 2025 · Expires Mar 16, 2027",
       "image": "/certifications/gcp-architect.svg"
     },
     {
-      "name": "Associate Cloud Engineer",
-      "issuer": "Google",
-      "date": "2026"
+      "name": "Associate Cloud Engineer Certification",
+      "issuer": "Google Cloud",
+      "date": "Issued 2026 · Expires Aug 7, 2029"
     },
     {
-      "name": "Cloud Digital Leader",
-      "issuer": "Google",
-      "date": "2025",
+      "name": "Cloud Digital Leader Certification",
+      "issuer": "Google Cloud",
+      "date": "Expires Feb 9, 2028",
       "image": "/certifications/gcp-leader.svg"
+    },
+    {
+      "name": "GitHub Foundations",
+      "issuer": "GitHub",
+      "date": "Issued Jan 28, 2025",
+      "image": "/certifications/github.svg"
+    },
+    {
+      "name": "AWS Educate Introduction to Cloud 101 – Training Badge",
+      "issuer": "Amazon Web Services Training and Certification",
+      "date": "Issued Mar 24, 2025"
+    },
+    {
+      "name": "Analyze Sentiment with Natural Language API – Skill Badge",
+      "issuer": "Google Cloud",
+      "date": "Issued Apr 29, 2025"
+    },
+    {
+      "name": "Automate Data Capture at Scale with Document AI – Skill Badge",
+      "issuer": "Google Cloud",
+      "date": "Issued Nov 3, 2024"
+    },
+    {
+      "name": "Build a Secure Google Cloud Network – Skill Badge",
+      "issuer": "Google Cloud",
+      "date": "Issued Jul 27, 2026"
+    },
+    {
+      "name": "Build Infrastructure with Terraform on Google Cloud – Skill Badge",
+      "issuer": "Google Cloud",
+      "date": "Issued Jul 27, 2026"
+    },
+    {
+      "name": "Create Your First Gemini Enterprise Application",
+      "issuer": "Google Cloud",
+      "date": "Issued Jul 27, 2026"
+    },
+    {
+      "name": "Implement Load Balancing on Compute Engine – Skill Badge",
+      "issuer": "Google Cloud",
+      "date": "Issued Jul 14, 2026"
+    },
+    {
+      "name": "Set Up an App Dev Environment on Google Cloud – Skill Badge",
+      "issuer": "Google Cloud",
+      "date": "Issued Jul 14, 2026"
+    },
+    {
+      "name": "Oracle Cloud Infrastructure 2025 Certified Foundations Associate",
+      "issuer": "Oracle",
+      "date": "Expires Sep 10, 2027 · Unverified",
+      "image": "/certifications/oci-foundations.svg"
     }
   ],
   "leadership": [
