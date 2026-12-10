@@ -1,7 +1,20 @@
 "use client";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useState, useEffect } from "react";
-import { Home, User, Briefcase, FolderGit2, Award, Menu, X, BookOpen, Mail, Sun, Moon } from "lucide-react";
+import {
+  Home,
+  User,
+  Briefcase,
+  FolderGit2,
+  Award,
+  ArrowUpRight,
+  Menu,
+  X,
+  BookOpen,
+  Mail,
+  Sun,
+  Moon,
+} from "lucide-react";
 import Link from "next/link";
 import { cn } from "@/lib/cn";
 import { useTheme } from "next-themes";
@@ -126,10 +139,11 @@ export function Navbar() {
                 href="https://stellar2703.github.io/blog"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-foreground transition-colors flex items-center gap-2"
+                className="group flex items-center gap-2 rounded-lg border border-accent/25 bg-accent/10 px-4 py-2 text-sm font-semibold text-accent shadow-sm transition-all hover:bg-accent hover:text-background hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               >
                 <BookOpen className="size-4" />
                 <span>Blog</span>
+                <ArrowUpRight className="size-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </Link>
 
               {/* Divider */}
@@ -214,14 +228,15 @@ export function Navbar() {
             ))}
             
             <Link
-              href="https://stellar2703.github.io"
+              href="https://stellar2703.github.io/blog"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-foreground/5 hover:text-foreground transition-colors"
+              className="flex items-center gap-3 rounded-lg border border-accent/25 bg-accent/10 px-4 py-3 text-sm font-semibold text-accent transition-colors hover:bg-accent/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               onClick={() => setMobileOpen(false)}
             >
               <BookOpen className="size-4.5" />
               <span>Blog</span>
+              <ArrowUpRight className="ml-auto size-4" />
             </Link>
           </div>
         </motion.div>

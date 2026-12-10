@@ -49,7 +49,7 @@ const buildLinks = (urls: Props["urls"] = {}) => [
     color: "text-orange-700 dark:text-orange-400",
   },
   {
-    href: urls.blog || urls.portfolio,
+    href: urls.portfolio || urls.blog,
     label: "Portfolio",
     Icon: FiGlobe,
     color: "text-violet-700 dark:text-violet-300",
