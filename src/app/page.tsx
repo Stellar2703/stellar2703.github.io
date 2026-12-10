@@ -71,9 +71,9 @@ export default function Home() {
             {/* Detail Column */}
             <div className="md:col-span-2 space-y-6">
               <p className="text-muted leading-relaxed text-sm sm:text-base">
-                I am a dedicated Software Engineer with a deep interest in distributed systems, clean code architectures,
-                and cloud infrastructure. With strong fundamentals in Data Structures and Algorithms, I enjoy designing
-                efficient systems and building robust backend and full-stack applications.
+                I am a final-year B.Tech Information Technology student graduating in 2027, with internship experience in
+                Java, Spring Boot, and backend development. I enjoy building REST APIs and database-driven applications
+                while strengthening my foundations in DSA, OOP, Operating Systems, and DBMS.
               </p>
 
               <div className="grid sm:grid-cols-2 gap-4 text-sm text-muted">

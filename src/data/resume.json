@@ -11,76 +11,68 @@
       "portfolio": "https://stellar2703.github.io",
       "blog": "https://stellar2703.github.io"
     },
-    "summary": "Aspiring Software Engineer with strong foundations in Data Structures, Algorithms, and Object-Oriented Design. Proven experience in building scalable backend systems and full-stack applications. Skilled in distributed systems, concurrency, containerization, and cloud-native architectures."
+    "summary": "Final-year B.Tech IT student (2027) with internship experience in Java, Spring Boot, and backend development. Strong foundation in DSA, OOP, Operating Systems, and DBMS, with hands-on experience building REST APIs and database-driven applications. Seeking entry-level Software Engineer opportunities."
   },
   "skills": [
     "Java",
     "Python",
     "C",
-    "C++ (Basics)",
-    "JavaScript",
-    "Node.js",
-    "Express.js",
+    "SQL",
     "Spring Boot",
     "REST APIs",
-    "API Design",
+    "Node.js",
+    "Express.js",
     "MySQL",
-    "Database Design",
-    "Query Optimization",
-    "Indexing",
-    "Data Structures",
-    "Algorithms",
+    "MongoDB",
+    "PostgreSQL",
+    "DSA",
     "OOP",
     "Operating Systems",
     "Computer Networks",
+    "DBMS",
     "System Design",
     "Docker",
-    "Kubernetes",
-    "Jenkins",
-    "Grafana",
     "AWS",
-    "OpenStack",
-    "Github",
+    "GCP",
     "Git",
-    "Linux CLI"
+    "GitHub",
+    "Linux",
+    "CI/CD"
   ],
   "skillsByCategory": {
     "Programming": [
       "Java",
       "Python",
       "C",
-      "C++ (Basics)",
-      "JavaScript"
+      "SQL"
     ],
-    "Backend & Databases": [
-      "Node.js",
-      "Express.js",
+    "Backend": [
       "Spring Boot",
       "REST APIs",
-      "API Design",
+      "Node.js",
+      "Express.js"
+    ],
+    "Databases": [
       "MySQL",
-      "Database Design",
-      "Query Optimization",
-      "Indexing"
+      "MongoDB",
+      "PostgreSQL"
     ],
     "CS Fundamentals": [
-      "Data Structures",
-      "Algorithms",
+      "DSA",
       "OOP",
       "Operating Systems",
       "Computer Networks",
+      "DBMS",
       "System Design"
     ],
-    "DevOps & Cloud": [
+    "Cloud & DevOps": [
       "Docker",
-      "Kubernetes",
-      "Jenkins",
-      "Grafana",
       "AWS",
-      "OpenStack",
-      "Github",
+      "GCP",
       "Git",
-      "Linux CLI"
+      "GitHub",
+      "Linux",
+      "CI/CD"
     ]
   },
   "education": [
@@ -88,58 +80,71 @@
       "institution": "Bannari Amman Institute of Technology",
       "degree": "B.Tech in Information Technology (Honors)",
       "start": "Sep 2023",
-      "end": "Mar 2027",
-      "location": "CGPA: 8.02 | Erode, India"
+      "end": "Mar 2027 (Expected)",
+      "location": "CGPA: 8.12"
     }
   ],
   "experience": [
     {
+      "title": "Junior Engineer Intern – Multicoreware Inc. (Dec 2026 – Present)",
+      "bullets": [
+        "Learning about RISC-V architecture, SIMD concepts, and vectorization techniques.",
+        "Exploring RISC-V Vector (RVV) extensions and SIMD instructions for basic computational optimizations."
+      ]
+    },
+    {
+      "title": "Software Trainee Engineer (Intern) – BYTS India (Sep 2026 – Nov 2026)",
+      "bullets": [
+        "Contributed to backend application development using Java and Spring Boot, implementing software features and application improvements.",
+        "Participated in debugging, testing, and maintaining applications while collaborating with the engineering team."
+      ]
+    },
+    {
       "title": "Software Developer Intern – Rampex Technologies (Aug 2025 – Feb 2026)",
       "bullets": [
-        "Implemented backend APIs and processing workflows in a cloud-native LMS platform, improving availability and reducing deployment failures by 30%.",
-        "Collaborated on debugging production issues, optimizing database queries, and automating deployment workflows, improving overall system performance and maintainability."
+        "Built 15+ RESTful APIs in Node.js and Express.js for authentication (JWT), user management, progress tracking, revision planning, search, bookmarks, notes, and analytics, backed by MongoDB and Redis.",
+        "Reduced the initial JavaScript payload through lazy loading, and improved API response times with Redis caching."
       ]
     }
   ],
   "projects": [
     {
+      "name": "Stellar Assessments – Online Assessment Platform",
+      "description": "Developed a Spring Boot backend with a layered controller–service–repository architecture, supporting 100+ concurrent users in stress testing. Built secure, isolated Docker-based code execution environments and automated evaluation and monitoring pipelines, reducing operational overhead by 50%. Optimized database indexing and query execution plans, improving throughput by 35%.",
+      "url": "https://sa.bitinfra.in",
+      "image": "/projects/terminus.png",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "PostgreSQL",
+        "Docker",
+        "AWS"
+      ]
+    },
+    {
       "name": "LANturn – Network-Wide Power Orchestration System",
-      "description": "Built a centralized orchestration system managing 300+ machines, ensuring reliable remote execution. Designed retry mechanisms and failure-handling logic to improve reliability of Wake-on-LAN operations. Implemented scheduling strategies and backend optimizations, improving operational efficiency by 40%. Simulated failure scenarios to validate recovery workflows and reduce manual intervention by 80%.",
+      "description": "Built a centralized orchestration backend managing 300+ machines with reliable remote execution using Wake-on-LAN and Windows RDP. Designed retry and failure-handling mechanisms, improving Wake-on-LAN reliability. Implemented scheduling strategies and backend optimizations to improve operational efficiency by 40%. Simulated failures to validate recovery workflows, reducing manual intervention by 80%.",
       "url": "https://lanturn.bitinfra.in",
       "image": "/projects/lanturn.png",
       "tags": [
         "Next.js",
         "Node.js",
         "Express",
-        "MySQL",
-        "Wake-on-LAN (WOL)",
+        "MongoDB",
+        "Wake-on-LAN",
         "Windows RDP"
       ]
     },
     {
-      "name": "Terminus Assess – Linux-Based Assessment Infrastructure Platform",
-      "description": "Designed and stress-tested a Linux-based assessment system handling 100+ concurrent users, focusing on availability and fault isolation. Built secure Docker-based execution environments ensuring reproducibility and system stability. Implemented automated evaluation pipelines and monitoring checks, reducing operational overhead by 50%. Optimized database indexing and query execution plans, improving system throughput by 35%.",
-      "url": "https://github.com/stellar2703/Linux-Test_Portal-Backend",
-      "image": "/projects/terminus.png",
-      "tags": [
-        "React",
-        "Node.js",
-        "Linux",
-        "Docker",
-        "MySQL",
-        "AWS"
-      ]
-    },
-    {
-      "name": "FinSense – Data Processing & Analytics Engine",
-      "description": "Real-time streaming pipelines to continuously analyze live market data, news, transactions, and customer behavior. Engineered optimized data-processing pipelines, reducing execution time by 45% and memory usage by 30%. Designed modular components enabling reproducible processing and easier fault isolation.",
+      "name": "FinSense – Real-Time Data Processing & Analytics Engine",
+      "description": "Built real-time streaming pipelines to analyze live market data, news, transactions, and customer behavior. Integrated the Gemini API for LLM-based analysis of streamed text data. Optimized data-processing pipelines, reducing execution time by 45% and memory usage by 30%, with modular components for reproducible processing and fault isolation.",
       "url": "https://finsense.bitinfra.in",
       "image": "/projects/finsense.png",
       "tags": [
         "Python",
-        "Data Pipelines",
-        "Gemini API",
         "Pathway",
+        "Gemini API",
         "Next.js"
       ]
     }
@@ -152,35 +157,24 @@
       "image": "/certifications/gcp-architect.svg"
     },
     {
+      "name": "Associate Cloud Engineer",
+      "issuer": "Google",
+      "date": "2026"
+    },
+    {
       "name": "Cloud Digital Leader",
       "issuer": "Google",
       "date": "2025",
       "image": "/certifications/gcp-leader.svg"
-    },
-    {
-      "name": "GitHub Foundations",
-      "issuer": "GitHub",
-      "date": "2024",
-      "image": "/certifications/github.svg"
-    },
-    {
-      "name": "OCI Foundations Associate",
-      "issuer": "Oracle",
-      "date": "2025",
-      "image": "/certifications/oci-foundations.svg"
     }
   ],
-  "languages": [
-    "English",
-    "Tamil",
-    "Hindi"
-  ],
   "leadership": [
-    "Winner – Code Cubicle Hackathon (GeekRoom × Microsoft × Pathway)",
-    "Finalist – Smart India Hackathon 2025 (8L+ participants)",
-    "Google Developer Groups Organizer (2025–2026)",
-    "Microsoft Student Ambassador (2024 – Present)"
+    "Winner, Code Cubicle Hackathon (GeekRoom, Microsoft, Pathway)",
+    "Finalist, Smart India Hackathon 2025 (8L+ participants)",
+    "LeetCode: max contest rating 1750 (700+ problems solved)",
+    "Codeforces: Pupil",
+    "Google Developer Groups Organizer (2025–2026) & Microsoft Student Ambassador (2024–2026)"
   ],
-  "generatedAt": "2026-07-15T22:59:00.000Z",
-  "sourcePdf": "Shashwath_V_R_Resume.pdf"
+  "generatedAt": "2026-12-10T10:30:19.550Z",
+  "sourcePdf": "ShashwathVR.pdf"
 }
